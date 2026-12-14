@@ -1,0 +1,9 @@
+# Minest 3D 动物园
+
+[在线游览](https://peckzou.github.io/minest-3d/) · [动物图鉴](https://peckzou.github.io/minest-3d/Animals.html) · [七大洲物种清单](https://peckzou.github.io/minest-3d/Minest-Continents.csv)
+
+浏览器中的 3D 自然动物园。主岛七大洲展区收录 321 种动物，另有野生动物园巡游、主题馆、海洋馆和植物园。
+
+GitHub Pages 从 `main` 分支的 `/docs` 发布。在线版按需加载 GLB 模型。持有本地完整构建工作区时，可运行 `python3 scripts/stage-pages.py` 从本地构建产物更新站点。
+
+动物模型来源及授权见 [模型清单](docs/models/manifest.json)，植物资产声明见 [ProcThreeTree 授权](docs/garden/ProcThreeTree-LICENSE.txt)。
