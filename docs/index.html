@@ -167,7 +167,7 @@ body[data-air=flight] .loc h1{font-size:30px}
 @media(max-width:740px){#gardenControls{top:91px}#gardenControls button,#gardenControls select{font-size:12px;padding:6px}}
 #gardenControls #gardenSpecies{width:168px;background:#fff1c8}
 @media(max-width:660px){#gardenControls{max-width:94vw;border-radius:15px}#gardenControls #gardenSpecies{width:132px}#gardenLake{display:none}}
-</style></head><body>
+</style><script src="wildmesh.js"></script></head><body>
 <canvas id="stage" tabindex="0" aria-label="可拖动旋转的动物园三维场景"></canvas><div class="shade"></div>
 <canvas id="wildPins" aria-hidden="true"></canvas>
 <div id="airbar" hidden><div id="layers"></div><button id="clearTheme" hidden></button></div>
@@ -181,7 +181,14 @@ body[data-air=flight] .loc h1{font-size:30px}
 <div class="museumPath"><button id="hallBack">‹ 全部馆</button><strong id="hallCount"></strong><button id="walkToDoor" hidden>前往入口</button><button id="showRange">沙盘定位 ↗</button></div>
 <div id="galleryList"></div></dialog>
 <header><div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="20" cy="20" r="17"/><path d="M5 25l11-14 7 11 4-6 8 11M10 28l8-10 5 8"/></svg><div><b>Minest</b><small>NATURAL WORLD</small></div></div><div class="right"><nav class="modes" aria-label="观察模式"><button id="wetBtn">湿地</button><button id="polarBtn">极地</button><button id="rainBtn">雨林</button><button data-mode="herd">观象</button><button data-mode="overview">全岛</button><button data-mode="flight">飞行</button><button data-mode="walk">步行</button></nav><button class="round" id="helpBtn" aria-label="操作说明" aria-expanded="false">?</button></div></header>
-<section id="help" hidden><strong>游览操作</strong><p>点击野生动物园搭乘巡游车，选择动物可直接停车，近看时拖动旋转、滚轮缩放。飞行时拖动或用 WASD 平移，Q 降低，E 升高，方向键改变视角，Shift 加速。点标记飞到动物上方，按 Esc 返回全岛。16 座自然主题馆和一座大型海洋馆分布在环岛栈道两侧。在全岛视角选择展馆，点击馆名抵达门前，沿栈桥步行入馆。在馆内沿栈道漫游，点观察动物可转向附近动物。海洋馆可沿坡道穿过海底隧道，到达鲸海观景台。点击馆内的近看，再选同馆下一种，可沿主题路线游览。全岛地图上，点击亮点直达动物群，点击岛心进入湖畔公园。环岛巡游时可暂停步行。全岛和观象时，拖动旋转，滚轮或双指捏合缩放。点击导览图上的区域可直接取景。</p><p>全岛有 62 片栖息地。搜索动物或点击环岛导览上的标记，即可跟随动物。拖动旋转，滚轮或双指缩放，按 Esc 返回步道。展区内可用 WASD 自由行走，左右方向键或拖动可转向，穿过南门即可回到环道。湖岸西路通往草原，林径东路通往湿地。四区使用同一套自由步行操作，沿环道可转入雨林、极地与湿地支路。默认游线经雨林栈道、极地冰岸和湿地木栈桥，再接回主环道。到达动物观察点后，可用望远镜近看。自动漫步经过动物时会转向栖息地。</p><p><a href="Animals.html" style="color:#eedcaa">查看 321 种动物图鉴</a></p><details><summary>Mint 模型与授权</summary><div><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/emperor-penguin" target="_blank" rel="noopener">Emperor Penguin</a> · CC0 1.0 · <span data-mint="emperor-penguin">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/african-elephant" target="_blank" rel="noopener">African Elephant 3D model</a> · CC0 1.0 · <span data-mint="african-elephant">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/giraffe" target="_blank" rel="noopener">Giraffe 3D model</a> · CC0 1.0 · <span data-mint="giraffe">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/plains-zebra" target="_blank" rel="noopener">Plains Zebra 3D model</a> · CC0 1.0 · <span data-mint="plains-zebra">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/white-rhinoceros" target="_blank" rel="noopener">White Rhinoceros 3D model</a> · CC0 1.0 · <span data-mint="white-rhinoceros">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/african-lion" target="_blank" rel="noopener">African Lion 3D model</a> · CC0 1.0 · <span data-mint="african-lion">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/sumatran-tiger" target="_blank" rel="noopener">Sumatran Tiger 3D model</a> · CC0 1.0 · <span data-mint="sumatran-tiger">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/baby-orangutan" target="_blank" rel="noopener">Baby Orangutan 3D model</a> · CC0 1.0 · <span data-mint="baby-orangutan">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/two-toed-sloth" target="_blank" rel="noopener">Two-Toed Sloth 3D model</a> · CC0 1.0 · <span data-mint="two-toed-sloth">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/toucan" target="_blank" rel="noopener">Toucan 3D model</a> · CC0 1.0 · <span data-mint="toucan">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/sleeping-lion" target="_blank" rel="noopener">Sleeping Lion 3D model</a> · CC0 1.0 · <span data-mint="sleeping-lion">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/polar-bear" target="_blank" rel="noopener">Polar Bear 3D model</a> · CC0 1.0 · <span data-mint="polar-bear">准备中</span></p></div></details></section>
+<section id="help" hidden><div id="wmPanel" hidden style="padding:12px 0 16px;margin-bottom:14px;border-bottom:1px solid #ffffff38">
+<strong>WildMesh 动物模型</strong>
+<p id="wmStatus" role="status"></p>
+<p>选择转换好的 GLB 文件，可一次导入 6 个。模型仅保存在此浏览器，导入后自动刷新。</p>
+<input id="wmInput" type="file" multiple accept=".glb" aria-label="选择本地动物模型" style="width:100%;margin-bottom:8px">
+<button id="wmReset" hidden>恢复原版</button>
+<a href="https://github.com/peckzou/minest-3d/blob/main/scripts/WildMesh.md" target="_blank" rel="noopener" style="color:inherit">转换说明 ↗</a>
+</div><strong>游览操作</strong><p>点击野生动物园搭乘巡游车，选择动物可直接停车，近看时拖动旋转、滚轮缩放。飞行时拖动或用 WASD 平移，Q 降低，E 升高，方向键改变视角，Shift 加速。点标记飞到动物上方，按 Esc 返回全岛。16 座自然主题馆和一座大型海洋馆分布在环岛栈道两侧。在全岛视角选择展馆，点击馆名抵达门前，沿栈桥步行入馆。在馆内沿栈道漫游，点观察动物可转向附近动物。海洋馆可沿坡道穿过海底隧道，到达鲸海观景台。点击馆内的近看，再选同馆下一种，可沿主题路线游览。全岛地图上，点击亮点直达动物群，点击岛心进入湖畔公园。环岛巡游时可暂停步行。全岛和观象时，拖动旋转，滚轮或双指捏合缩放。点击导览图上的区域可直接取景。</p><p>全岛有 62 片栖息地。搜索动物或点击环岛导览上的标记，即可跟随动物。拖动旋转，滚轮或双指缩放，按 Esc 返回步道。展区内可用 WASD 自由行走，左右方向键或拖动可转向，穿过南门即可回到环道。湖岸西路通往草原，林径东路通往湿地。四区使用同一套自由步行操作，沿环道可转入雨林、极地与湿地支路。默认游线经雨林栈道、极地冰岸和湿地木栈桥，再接回主环道。到达动物观察点后，可用望远镜近看。自动漫步经过动物时会转向栖息地。</p><p><a href="Animals.html" style="color:#eedcaa">查看 321 种动物图鉴</a></p><details><summary>Mint 模型与授权</summary><div><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/emperor-penguin" target="_blank" rel="noopener">Emperor Penguin</a> · CC0 1.0 · <span data-mint="emperor-penguin">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/african-elephant" target="_blank" rel="noopener">African Elephant 3D model</a> · CC0 1.0 · <span data-mint="african-elephant">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/giraffe" target="_blank" rel="noopener">Giraffe 3D model</a> · CC0 1.0 · <span data-mint="giraffe">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/plains-zebra" target="_blank" rel="noopener">Plains Zebra 3D model</a> · CC0 1.0 · <span data-mint="plains-zebra">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/white-rhinoceros" target="_blank" rel="noopener">White Rhinoceros 3D model</a> · CC0 1.0 · <span data-mint="white-rhinoceros">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/african-lion" target="_blank" rel="noopener">African Lion 3D model</a> · CC0 1.0 · <span data-mint="african-lion">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/sumatran-tiger" target="_blank" rel="noopener">Sumatran Tiger 3D model</a> · CC0 1.0 · <span data-mint="sumatran-tiger">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/baby-orangutan" target="_blank" rel="noopener">Baby Orangutan 3D model</a> · CC0 1.0 · <span data-mint="baby-orangutan">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/two-toed-sloth" target="_blank" rel="noopener">Two-Toed Sloth 3D model</a> · CC0 1.0 · <span data-mint="two-toed-sloth">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/toucan" target="_blank" rel="noopener">Toucan 3D model</a> · CC0 1.0 · <span data-mint="toucan">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/sleeping-lion" target="_blank" rel="noopener">Sleeping Lion 3D model</a> · CC0 1.0 · <span data-mint="sleeping-lion">准备中</span></p><p><a style="color:#eedcaa" href="https://mint.gg/free-3d-models/polar-bear" target="_blank" rel="noopener">Polar Bear 3D model</a> · CC0 1.0 · <span data-mint="polar-bear">准备中</span></p></div></details></section>
 <div id="gardenControls" hidden><select id="gardenZone" aria-label="选择植物专类园"></select><select id="gardenSpecies" aria-label="定位植物"><option value="">植物图鉴 · 142 种</option></select><button id="gardenLake">镜湖水榭</button><button id="gardenExit">返回栈道</button></div><div id="driveNav"><div id="biomeStops"></div><div id="herdStops"></div><div class="pickTrail"><select id="safariPick" aria-label="选择动物"><option value="">100 种动物</option></select><select id="watchAct" aria-label="观察行为"><option value="">观察行为</option><option>吃草</option><option>饮水</option><option>休息</option><option>穿越车道</option><option>迁徙</option><option>觅食</option></select></div><div class="tripLine"><i id="rideProgress"></i></div><div id="tripStats"></div></div><div id="oceanHud" hidden></div><section class="loc"><div class="en" id="english"></div><h1 id="title"></h1><p id="subtitle"></p><div class="tools"><button id="visitDoor" hidden></button><button id="lookBay" hidden>观察动物</button><button id="exhibits" hidden>下一站</button><button id="tourNext" hidden></button><button id="action"></button><button id="gardenDoor">植物园</button><button id="rideDoor">野生动物园</button><button id="oceanDoor">海洋馆</button><button id="openMuseum">主题馆</button><button id="openMap">七大洲地图</button><button id="guideBtn" aria-expanded="false" aria-controls="guide">搜索与导览</button><button id="binoculars" hidden>望远镜</button><button id="fixedCamera" hidden>固定镜头</button><button id="nextAnimal" hidden>同区下一种</button><button id="hallBtn">岛心公园</button><button id="visitor" hidden>第一人称</button><button id="inspect" hidden>看另一侧</button><button id="reset">视角复位</button></div><div class="rideControls"><div class="tools"><button id="ridePlay"></button><button id="rideSpeed"></button><button id="rideView"></button><button id="rideLook"></button><button id="rideAbove">俯瞰兽群</button><button id="rideSpecies" hidden>换物种</button><button id="rideSwap">换一只</button><button id="rideExit">返回全岛</button></div></div></section>
 <section id="guide" hidden aria-label="步行观察点"><div class="finder"><input type="search" id="find" aria-label="搜索动物或园区" placeholder="动物名、英文名或园区"><a href="Animals.html">图鉴 ↗</a></div><div id="matches" hidden></div><div id="places"></div></section>
 <div class="directions" hidden><button class="round" hidden id="strafeL" aria-label="向左横移">←</button><button class="round" hidden id="strafeR" aria-label="向右横移">→</button><button class="round" id="back" aria-label="沿步道后退">−</button><button class="round" id="forward" aria-label="沿步道前进">＋</button></div>
@@ -8840,26 +8847,26 @@ function makeWalkHall(T,scene,base,records,ring,wetExit,extra){
   const shade=new T.Mesh(geom,shadowMat);group.add(shade);return shade
  }
  const live=new Map(),loader=new T.GLTFLoader();let wanted=[],pending=0;
- function release(root){root.traverse(n=>{if(!n.isMesh)return;n.geometry.dispose();for(const m of [].concat(n.material)){for(const v of Object.values(m))if(v&&v.isTexture){v.image?.close?.();v.dispose()};m.dispose()}})}
+ function release(root){if(root.children[0]?.wildDoe)release(root.children[0].wildDoe);root.traverse(n=>{if(!n.isMesh)return;n.geometry.dispose();for(const m of [].concat(n.material)){for(const v of Object.values(m))if(v&&v.isTexture){v.image?.close?.();v.dispose()};m.dispose()}})}
  function pump(){
   while(pending<3){const p=wanted.find(p=>!live.has(p.id));if(!p)break;
    const slot={};live.set(p.id,slot);pending++;
 
    slot.fail=err=>{console.error("Load failed",p.id,err);slot.failed=true;finish()};function finish(){pending--;pump()}
-   slot.parse=data=>{if(!wanted.includes(p)){live.delete(p.id);finish();return}try{loader.parse(modelBytes(data).buffer,'',g=>{
+   slot.parse=data=>{if(!wanted.includes(p)){live.delete(p.id);finish();return}try{(data.scene ? cb=>cb(data) : (cb,fail)=>loader.parse(modelBytes(data).buffer,'',cb,fail))(g=>{
     if(!wanted.includes(p)){release(g.scene);live.delete(p.id);finish();return}
     g.scene.traverse(n=>{if(n.isMesh)for(const m of [].concat(n.material)){if(m.map&&m.emissive){m.emissiveMap=m.map;m.emissive.setHex(0xffffff);m.emissiveIntensity=.12;m.roughness=.86;m.metalness=0;m.map.anisotropy=4;m.needsUpdate=true}}});
     const units=slot.units=[],others=slot.others=[];
     function member(model,p){
      const unit={};units.push(unit);
-    prepareWildModel(T,model,p);
-    const box=new T.Box3().setFromObject(model),size=box.getSize(vec()),center=box.getCenter(vec());
+    if(!model.wildClips)prepareWildModel(T,model,p);
+    const box=model.wildBox||new T.Box3().setFromObject(model),size=box.getSize(vec()),center=box.getCenter(vec());
     const s=Math.min(p.span/Math.max(size.x,size.z),p.height/size.y);model.position.set(-center.x*s,-box.min.y*s,-center.z*s);model.scale.setScalar(s);
     const root=new T.Group();root.position.set(p.x,p.ground,p.z);root.rotation.y=Math.atan2(p.trail.x-p.x,p.trail.z-p.z)+.48;root.add(model);group.add(root);root.name=p.member?p.id+"-"+p.member:p.id;unit.root=root;unit.shade=contact(p,size,s);
     root.userData.floorAt=p.floorAt;
     p.actualHeight=size.y*s;p.actualSpan=Math.max(size.z,size.x)*s;
-    {const motions=[];model.traverse(n=>{if(n.isMesh&&!n.userData.rigid)motions.push(exhibitionMotion(T,n,p))});
-    const feet=wildRig(T,root,p,size,s);
+    {const motions=[];model.traverse(n=>{if(!model.wildClips&&n.isMesh&&!n.userData.rigid)motions.push(exhibitionMotion(T,n,p))});
+    const feet=WildMesh.animator(model,p)||wildRig(T,root,p,size,s);
     if(unit.shade&&root.userData.contacts){
      const w=Math.min(p.actualHeight*.235,p.actualSpan*.20);
      for(const f of root.userData.contacts){
@@ -8878,14 +8885,14 @@ function makeWalkHall(T,scene,base,records,ring,wetExit,extra){
     };unit.pose(lastTime)}
     }
     // Share texture maps. Skinning, morph targets and foot anchors are per animal.
-    const template=p.count>1?g.scene.clone(true):null;
+    const template=p.count>1?WildMesh.clone(g.scene):null;
     if(template)template.traverse(m=>{if(m.isMesh)m.geometry=m.geometry.clone()});
     member(g.scene,p);slot.root=units[0].root;
     slot.expand=()=>{
      for(let i=1;i<p.count;i++){
       const factor=i===p.count-1?.75:.89+.115*Math.sin(i*8.2+p.seed);
       const a={...p,member:i,seed:p.seed+i*4.293,head:null,flap:null,stride:i,odometer:0,height:p.height*factor,span:p.span*factor};
-      const model=template.clone(true);
+      const model=WildMesh.clone(i%3 && g.scene.wildDoe || template);
       model.traverse(m=>{if(m.isMesh)m.geometry=m.geometry.clone()});
       member(model,a);others.push(a)
      }
@@ -8907,7 +8914,7 @@ function makeWalkHall(T,scene,base,records,ring,wetExit,extra){
     slot.pose(lastTime);
     finish()
    },slot.fail)}catch(e){slot.fail()}};
-   fetchAtlasModel(p.id).then(slot.parse,slot.fail)
+   WildMesh.load(p.id).then(scene=>scene?{scene}:fetchAtlasModel(p.id)).then(slot.parse,slot.fail)
   }
  }
  window.readAnimal=(id,data)=>live.get(id)?.parse(data);
@@ -9558,7 +9565,9 @@ window.readAnimal=(id,data)=>{
 };
 let series=0,activeRoom=null,approach=null,autoDoor=null,roomPage=0,roomScene=null,roomInfo=null;
 const stationAssets=['giraffe','african-elephant','plains-zebra','white-rhinoceros','african-lion','sumatran-tiger','baby-orangutan','two-toed-sloth','toucan','polar-bear','emperor-penguin'];
-function galleryFigure(a){
+async function galleryFigure(a){
+ const replacement=await WildMesh.load(a.id||stationAssets[a.station]);
+ if(replacement)return replacement;
  if(!a.id){
   if(stationAssets[a.station])return mintSource(T,stationAssets[a.station]).then(obj=>{
    const clone=obj.clone(true);clone.traverse(m=>{if(m.isMesh){m.geometry=m.geometry.clone();m.material=m.material.clone();m.userData.sharedMaps=true}});return clone
@@ -9569,7 +9578,7 @@ function galleryFigure(a){
   new T.GLTFLoader().parse(bytes.buffer,'',g=>resolve(g.scene),reject);
  }))
 }
-function releaseGallery(group){
+function releaseGallery(group){if(group.wildDoe)releaseGallery(group.wildDoe);
  group.removeFromParent?.();if(group.parent)group.parent.remove(group);
  const disposed=new Set();
  group.traverse(m=>{if(!m.isMesh)return;
@@ -9706,20 +9715,20 @@ function moveSubject(b,p,t){
  p.x=x0;p.z=z0;p.y=y;p.prev=t;
 }
 function addResident(b,p,g,model){
- if(p.a.id)prepareWildModel(T,model,p);
- const box=new T.Box3().setFromObject(model),size=box.getSize(V()),center=box.getCenter(V()),scale=Math.min(p.height/size.y,p.span/Math.max(size.x,size.z));
+ if(p.a.id&&!model.wildClips)prepareWildModel(T,model,p);
+ const box=model.wildBox||new T.Box3().setFromObject(model),size=box.getSize(V()),center=box.getCenter(V()),scale=Math.min(p.height/size.y,p.span/Math.max(size.x,size.z));
  const holder=new T.Group();holder.name=p.a.name;holder.add(model);
  model.scale.multiplyScalar(scale);model.position.multiplyScalar(scale).sub(V(center.x,box.min.y,center.z).multiplyScalar(scale));
  g.add(holder);p.actual=size.y*scale;
  const poses=[];
- if(p.a.id||stationAssets[p.a.station])model.traverse(m=>{
+ if(!model.wildClips&&(p.a.id||stationAssets[p.a.station]))model.traverse(m=>{
   if(!m.isMesh||m.userData.rigid)return;
   const mat=m.material;mat.roughness=.85;mat.metalness=0;
   if(mat.map){mat.emissiveMap=mat.map;mat.emissive.setHex(p.aquatic?0x8adfff:0xffffff);mat.emissiveIntensity=p.aquatic?.38:.19}
   if(!p.wild)poses.push(exhibitionMotion(T,m,p))
  });
  p.length=size.z*scale;
- const feet=p.wild?rigSafari(T,holder,p,fieldFloor):p.id==='african-elephant'?elephantFeet(T,holder,p.actual,size.z*scale):wildRig(T,holder,p,size,scale);
+ const feet=WildMesh.animator(model,p)||(p.wild?rigSafari(T,holder,p,fieldFloor):p.id==='african-elephant'?elephantFeet(T,holder,p.actual,size.z*scale):wildRig(T,holder,p,size,scale));
  const pad=new T.Mesh(new T.CircleGeometry(1,24),new T.MeshBasicMaterial({color:0x14271e,transparent:true,opacity:.27,depthWrite:false}));
  pad.scale.set(size.x*scale*.56,size.z*scale*.5,1);pad.rotation.order='YXZ';pad.rotation.x=-Math.PI/2;
  if(!p.aquatic)g.add(pad);
@@ -9915,7 +9924,7 @@ const herds=driveSpecies.map(([name,rows],i)=>{
     if(h.residents.every(p=>(p.x-x)**2+(p.z-z)**2>((p.span+span)/2+1.8)**2))break
    }
    const seed=h.rand()*tau;
-   h.residents.push({id,a:source,label,seed,family,height:+H*scale,span,behavior:raw[0]==='*'?'graze':'ground',wild:true,
+   h.residents.push({id,variant:k%3,a:source,label,seed,family,height:+H*scale,span,behavior:raw[0]==='*'?'graze':'ground',wild:true,
     x,y:fieldFloor(x,z),z,bankReach,yaw:k===2&&j===0?a+Math.PI:seed,vx:0,vz:0,stride:seed,odometer:0,moving:1,action:'迁徙',bend:0,rest:0,
     speed:(.87+.32*h.rand())*clamp(.69+span*.36,.84,1.7),stage:(i+j)%4,wait:0,goal:null})
    const p=h.residents.at(-1);
@@ -10148,7 +10157,7 @@ function updatePlain(){
  pending.sort((a,b)=>a.rank-b.rank);
  const start=performance.now();
  for(const {p,skin} of pending.slice(0,4)){
-  const model=skin.model.clone(true);
+  const model=WildMesh.clone(p.variant && skin.model.wildDoe || skin.model);
   model.traverse(m=>{if(m.isMesh){
    m.geometry=m.geometry.clone();m.material=m.material.clone();m.userData.sharedMaps=true
   }});

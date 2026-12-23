@@ -7,3 +7,7 @@
 GitHub Pages 从 `main` 分支的 `/docs` 发布。在线版按需加载 GLB 模型。持有本地完整构建工作区时，可运行 `python3 scripts/stage-pages.py` 从本地构建产物更新站点。
 
 动物模型来源及授权见 [模型清单](docs/models/manifest.json)，植物资产声明见 [ProcThreeTree 授权](docs/garden/ProcThreeTree-LICENSE.txt)。
+
+[导入 WildMesh 动画](https://peckzou.github.io/minest-3d/?wildmesh=1) · [转换及使用说明](scripts/WildMesh.md) · [离线动物园与植物园源码下载](https://github.com/peckzou/minest-3d/releases/latest)
+
+主园、主题馆和野生动物园支持导入六套本地动画模型。未导入时使用原版动物。WildMesh 文件不随公开仓库或离线包分发。

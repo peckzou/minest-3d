@@ -1,5 +1,6 @@
 """Stage the tested offline build as a static GitHub Pages site."""
 import base64
+from wildmesh import enable_imports
 import hashlib
 import json
 from pathlib import Path
@@ -39,7 +40,7 @@ zoo = replace_once(zoo, walk_script, '')
 zoo = replace_once(zoo, 'pending--;script.remove();pump()', 'pending--;pump()')
 zoo = replace_once(zoo, 'script.onerror=slot.fail;document.body.append(script)', 'fetchAtlasModel(p.id).then(slot.parse,slot.fail)')
 zoo = replace_once(zoo, indoor[gallery_start:gallery_end], online_gallery)
-(site / 'index.html').write_text(zoo)
+(site / 'index.html').write_text(enable_imports(zoo))
 (site / 'Minest-Zoo.html').write_text(
     '<meta charset="utf-8"><script>location.replace("./"+location.search+location.hash)</script>'
     '<a href="./">打开 Minest 3D 动物园</a>')
