@@ -101,7 +101,10 @@ def enable_imports(html):
         if html.count(old) != 1:
             raise ValueError('页面结构已变化 '+old)
         html = html.replace(old, new)
-    patch('</head>', '<script src="wildmesh.js"></script></head>')
+    patch('</head>', '<script src="wildmesh.js"></script><script src="anima-zoo.js"></script></head>')
+    patch('<summary>Mint 模型与授权</summary><div>',
+          '<summary>动物模型与授权</summary><div>'
+          '<p><a style="color:#eedcaa" href="https://github.com/maxliebscher/animaJS" target="_blank" rel="noopener">animaJS</a> · 37 种动物的模型与动作 · MIT · <a style="color:#eedcaa" href="anima/THIRD_PARTY.md" target="_blank" rel="noopener">第三方声明</a></p>')
     patch('<strong>游览操作</strong>', """<div id="wmPanel" hidden style="padding:12px 0 16px;margin-bottom:14px;border-bottom:1px solid #ffffff38">
 <strong>WildMesh 动物模型</strong>
 <p id="wmStatus" role="status"></p>
