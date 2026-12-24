@@ -11,3 +11,5 @@ GitHub Pages 从 `main` 分支的 `/docs` 发布。在线版按需加载 GLB 模
 [导入 WildMesh 动画](https://peckzou.github.io/minest-3d/?wildmesh=1) · [转换及使用说明](scripts/WildMesh.md) · [离线动物园与植物园源码下载](https://github.com/peckzou/minest-3d/releases/latest)
 
 主园、主题馆和野生动物园支持导入六套本地动画模型。未导入时使用原版动物。WildMesh 文件不随公开仓库或离线包分发。
+
+[史前动物博物馆](https://peckzou.github.io/minest-3d/?hall=prehistoric) 位于「主题馆」内，联网访问 [Leon Made This 的中英文原馆](https://github.com/s010s/prehistoric-animal-museum)。
