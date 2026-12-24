@@ -11750,7 +11750,7 @@ function distributionMap(){
 }
 distributionMap()
 
-function frame(now){if($('distribution').open||$('museum').open){last=now;requestAnimationFrame(frame);return}const dt=clamp((now-last)/1000,0,.12);const elapsed=document.hidden?0:clamp((now-last)/1000,0,.125);last=now;time+=elapsed;hall.animate(time);for(const a of rainforestActors)a.update(time,stations[a.station].target);swim(time);paddle(time);for(const actor of safariActors){
+function frame(now){if($('distribution').open||$('museum').open||$('fossilHall')?.open){last=now;requestAnimationFrame(frame);return}const dt=clamp((now-last)/1000,0,.12);const elapsed=document.hidden?0:clamp((now-last)/1000,0,.125);last=now;time+=elapsed;hall.animate(time);for(const a of rainforestActors)a.update(time,stations[a.station].target);swim(time);paddle(time);for(const actor of safariActors){
  actor.update(time);
  const idx=['giraffe','african-elephant','plains-zebra','white-rhinoceros','african-lion'].indexOf(actor.id);
  if(idx>=0&&!actor.variant){const p=actor.root.position;stations[idx].target=[p.x,p.y+[2.65,1.58,1.06,1.13,.78][idx],p.z]}
@@ -11761,5 +11761,5 @@ if(mode==='walk'&&zoomed&&nearby>=0&&points.size===0)aimAt(stations[nearby]);pos
 }catch(err){$('problem').hidden=false;$('problem').textContent='无法显示 3D 预览。请使用已启用 WebGL 的浏览器打开。';console.error(err)}
 })();
 </script>
-<script src="prehistoric.js"></script>
+<script src="prehistoric.js?v=2"></script>
 </body></html>

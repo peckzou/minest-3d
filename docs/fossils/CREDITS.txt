@@ -1,0 +1,243 @@
+3D models · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Museum adaptations by Leon Made This contributors. Further mesh optimization and texture compression for this zoo.
+Source https://github.com/s010s/prehistoric-animal-museum/tree/3776ee334c21298fbe1a31b2b2b6bf047a6cba45/src/content/animals
+
+stegosaurus — Ferocious Industries
+“PBR Stegasaurus (Animated)” by Ferocious Industries, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/pbr-stegasaurus-animated-ec254ea1554941fe8a131f62db0faf3d
+
+allosaurus-pandras — PAndras (PusztaiAndras)
+“Allosaurus” by PAndras (PusztaiAndras), CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/allosaurus-6c5142e093a147bdb86e0eeb837b476c
+
+ankylosaurus — pikabobalex
+“甲龙” by pikabobalex, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/dino-ankylosaurus-55b9adcbcf7846e8a833bfc77eaf3d3f
+
+apatosaurus — toro ardido modelos 3d
+Model by toro ardido modelos 3d, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/apatosaurus-fecabec8e4ef42ef98b5480dbf50c57d
+
+baryonyx — Paleo Modelist
+Model by Paleo Modelist, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/baryonyx-09b838e4bad84b33a647c647f42f4acd
+
+brachiosaurus — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/brachiosaurus/phase4-smooth-20261126/model.glb
+
+carnotaurus — Cenker Turhan
+Model by Cenker Turhan, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/carnotaurus-dinosaur-548c9a0575b14deaae1f12ca9a6c31ca
+
+coelodonta — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/coelodonta/phase4-smooth-20261126/model.glb
+
+dilophosaurus — Marcel Schanz
+“Dilophosaurus” by Marcel Schanz, CC-BY-4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/dilophosaurus-d09b3aa874db4e1cbf29a14797ca351f
+
+dimetrodon — cp4096
+“异齿龙” by cp4096, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/dimetrodon-3ac7c6aada5e4c03849f9544bbc1afed
+
+gallimimus — htqj寒潭秋镜
+“似鸡龙” by htqj寒潭秋镜, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/gallimimus-3694e4706ca844549ce9a6d57c555091
+
+gigantoraptor — seth the yutyrannus
+Model by seth the yutyrannus, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/gigantoraptor-e51509d66d464104aef1b72c298a40cf
+
+iguanodon — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/iguanodon/phase4-t01-polish-20261126/model.glb
+
+lystrosaurus — seth the yutyrannus
+Model by seth the yutyrannus, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/lystrosaurus-32ea6a3bedd948638f9add8da7483b28
+
+maiasaura — Dino Dan
+Model by Dino Dan, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/maiasaura-with-rig-3da9f211ae304bd0afd1d15a290eabbd
+
+mammoth — SDPM Esare
+Model by SDPM Esare, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/3d-high-poly-baby-woolly-mammoth-fce1c86ccedf47a5b9627098be6719d5
+
+megatherium — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/megatherium/phase3-metric-yaw-20261126/model.glb
+
+oviraptor — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/oviraptor/phase4-smooth-20261126/model.glb
+
+pachycephalosaurus — Ferocious Industries
+Model by Ferocious Industries, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/pbr-pachycephalasaurus-animated-6eea5cee4afa4730bf75c6329a43e56d
+
+parasaurolophus — htqj寒潭秋镜
+“副栉龙” by htqj寒潭秋镜, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/parasaurolophus-0f25fa4a55ba48c88adef066161f5e83
+
+phorusrhacos — Museo [UV] Historia Natural; sculpture Dr. Julio Pitarch Reig; scan Jose A. Villena
+Model by Museo [UV] Historia Natural; sculpture Dr. Julio Pitarch Reig; scan Jose A. Villena; museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/phorusrhacos-longissimus-terror-bird-31a09128a2114480b62feeef92a9fba0
+
+protoceratops — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/protoceratops/ws3-compress-20261125/model.glb
+
+regaliceratops — Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy)
+Model by Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/regaliceratops-fb292480dc88483f919c3b11637da3da
+
+sarcosuchus — Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy)
+Model by Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/sarcosuchus-6cb4e0c2b53447409cc092f9cfa97c51
+
+sauropelta — Anees Animates
+“Animated Sauropelta (Free)” by Anees Animates, CC-BY-4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/animated-sauropelta-free-c6373f12f3954facb8d5fe48055c9161
+
+smilodon — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/smilodon/phase4-smooth-20261126/model.glb
+
+spinosaurus — Pedro B. Goulart
+Model by Pedro B. Goulart, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/spinosaurus-2a325726dd7b4a7c888277f262fd09bc
+
+therizinosaurus — Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy)
+Model by Julian Johnson-Mortimer (https://sketchfab.com/FreddyFoxFreddy); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/therizinosaurus-1fa8b9e2dd4b40c9b8ffcaead0bd8e66
+
+triceratops — wojciechmiedziocha
+Model by wojciechmiedziocha, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/triceratops-dinosaur-87527079bad44917ab1b98a456b46c7e
+
+tyrannosaurus-rex — Marcel Schanz
+Model by Marcel Schanz, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/tyrant-king-tyrannosaurus-6465a297fa784598adc49f6e0042d449
+
+velociraptor — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/velociraptor/phase3-metric-yaw-20261126/model.glb
+
+ammonite — Emil van Dam
+“菊石类” by Emil van Dam, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/ammonite-6f835b20078e4d7fbfa42d1dfe6797ba
+
+anomalocaris — Skache
+Model by Skache, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/anomalocaris-3d-model-dad76e60589a41e18a42db1e979f81f8
+
+archelon — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/archelon/phase3-metric-yaw-20261126/model.glb
+
+basilosaurus — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/basilosaurus/phase3-metric-yaw-20261126/model.glb
+
+dakosaurus — Julian Johnson-Mortimer (FreddyFoxFreddy)
+Model by Julian Johnson-Mortimer (FreddyFoxFreddy); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/dakosaurus-a531d5bca7f3477d97b50212300c8271
+
+dallasaurus — Julian Johnson-Mortimer (FreddyFoxFreddy)
+Model by Julian Johnson-Mortimer (FreddyFoxFreddy); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/dallasaurus-bfec76fbd5624d9fa9375668565af45c
+
+deinosuchus — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/deinosuchus/phase3-metric-yaw-20261126/model.glb
+
+dunkleosteus — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/dunkleosteus/phase3-metric-yaw-20261126/model.glb
+
+hallucigenia — huykhoi2407
+“怪诞虫” by huykhoi2407, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/hallucigenia-cambrian-animal-fad8306e863a4960b48e49c16c3806cf
+
+ichthyosaur — Julian Johnson-Mortimer / FreddyFoxFreddy
+Model by Julian Johnson-Mortimer / FreddyFoxFreddy, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/ichthyosaurus-ef8609f5efa84984bc1800bdb36aac3c
+
+liopleurodon — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/liopleurodon/phase4-smooth-20261126/model.glb
+
+livyatan — majorgalah
+“Livyatan melvillei” by majorgalah, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/models/8313bd7fde514b108c9ef469817b62ba
+
+megalodon — CanYuTsai
+Model by CanYuTsai, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/otodus-megalodon-updated-animations-7e65b8c51251440e9aca8385f286714f
+
+mosasaurus — Lukiethewesly13
+“Mosasaurus” by Lukiethewesly13, CC-BY-4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/mosasaurus-fe0c25c4ed4e4d4aa05312121e2f68df
+
+opabinia — billionlioe
+“Cambrian Alien - Alien weekly challenge” by billionlioe, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/models/d2111e360cdc4243aac23871836c49f5
+
+plesiosaurus — leo kerjean
+Model by leo kerjean, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/plesiosaure-2f59d503e0754c9d9e157a90ed415c38
+
+styxosaurus — Julian Johnson-Mortimer
+“Styxosaurus snowii” by Julian Johnson-Mortimer, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/models/c0ee838a9345458b91ef2cca3ba94542
+
+tullimonstrum — huykhoi2407
+“塔利怪物” by huykhoi2407, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/tully-monster-tullimonstrum-48e46fb0c1ba436a88a4b9e5bda693ee
+
+xiphactinus — Julian Johnson-Mortimer
+“Xiphactinus” by Julian Johnson-Mortimer, CC BY 4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/xiphactinus-4deb7371eed84a8ab539bb0072384198
+
+anurognathus — Robert_the_whale (https://sketchfab.com/Robert_the_whale)
+Model by Robert_the_whale (https://sketchfab.com/Robert_the_whale); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/anurognathus-pterosaur-bc7fe93b9c254bd2bd9f905e063ec86c
+
+archaeopteryx — khata
+Model by khata, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/archaeopteryx-cbec5591c584438392824d13fbef401b
+
+meganeura — Nobilis the Palaeovespa (@nobilishornet)
+“Meganeura Dinoraul but it is a bit accurate” by Nobilis the Palaeovespa (@nobilishornet), CC-BY-4.0; modified for the Prehistoric Animal Museum.
+https://sketchfab.com/3d-models/meganeura-dinoraul-but-it-is-a-bit-accurate-1aaab4a72fbc42b4901d5f1dde12a281
+
+microraptor — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/microraptor/phase3-metric-yaw-20261126/model.glb
+
+pteranodon — Chistodrako._. / Oscar López Riviello
+Model by Chistodrako._. / Oscar López Riviello, CC BY 4.0. Adapted by Leon Made This.
+https://sketchfab.com/3d-models/pteranodon-animated-7d7683df41d1405283f160e81a5dff1b
+
+pterodactylus — Leon Made This / s010s
+Leon Made This / s010s, Lowpoly Vault. Museum adaptation adds skeletal binding, motion and surface details.
+https://github.com/s010s/lowpoly-vault/blob/a4e316f33fa5deacfce79dc037384bc2eb8308db/assets/additions/pterodactylus/phase4-smooth-20261126/model.glb
+
+quetzalcoatlus — seirogan (https://sketchfab.com/seirogan)
+Model by seirogan (https://sketchfab.com/seirogan); flight motion adapted from Pteranodon (Animated) by Chistodrako._. / Oscar López Riviello (https://sketchfab.com/3d-models/pteranodon-animated-7d7683df41d1405283f160e81a5dff1b), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/pterosaur-quetzalcoatlus-5ef112b3208d4444a51e480beca56277
+
+rhamphorhynchus — Robear (@xiaorobear)
+“Low-poly Rhamphorhynchus idle” by Robear (@xiaorobear), CC-BY-4.0; modified for the Prehistoric Animal Museum. Runtime motion adapted from “Pteranodon (Animated)” by Chistodrako._. / Oscar López Riviello, CC-BY-4.0.
+https://sketchfab.com/3d-models/low-poly-rhamphorhynchus-idle-c1e35c7ac4374c778f78025717694675
+
+sordes — victory_mirosya (embedded credit); Paleo Modelist / victory_ (current model owner)
+Model by victory_mirosya (embedded credit); Paleo Modelist / victory_ (current model owner); museum preparation by Leon Made This.
+https://sketchfab.com/3d-models/sordes-pilosus-45afc7fc47f3402db1bca10e5b1ca6c5
+
+tupandactylus — Paleo Modelist (@victory_)
+“Tupandactylus” by Paleo Modelist (@victory_), CC-BY-4.0; modified for the Prehistoric Animal Museum. Runtime motion adapted from “Pteranodon (Animated)” by Chistodrako._. / Oscar López Riviello, CC-BY-4.0.
+https://sketchfab.com/3d-models/tupandactylus-4ea8f4466c2c4e61bc57c12af296d43a

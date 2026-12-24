@@ -40,7 +40,7 @@ zoo = replace_once(zoo, walk_script, '')
 zoo = replace_once(zoo, 'pending--;script.remove();pump()', 'pending--;pump()')
 zoo = replace_once(zoo, 'script.onerror=slot.fail;document.body.append(script)', 'fetchAtlasModel(p.id).then(slot.parse,slot.fail)')
 zoo = replace_once(zoo, indoor[gallery_start:gallery_end], online_gallery)
-(site / 'index.html').write_text(replace_once(enable_imports(zoo), '</body></html>', '<script src="prehistoric.js"></script>\n</body></html>'))
+(site / 'index.html').write_text(replace_once(replace_once(enable_imports(zoo), "function frame(now){if($('distribution').open||$('museum').open)", "function frame(now){if($('distribution').open||$('museum').open||$('fossilHall')?.open)"), '</body></html>', '<script src="prehistoric.js?v=2"></script>\n</body></html>'))
 (site / 'Minest-Zoo.html').write_text(
     '<meta charset="utf-8"><script>location.replace("./"+location.search+location.hash)</script>'
     '<a href="./">打开 Minest 3D 动物园</a>')
